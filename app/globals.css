@@ -1999,6 +1999,20 @@ body::after{
   .voice-dots button.is-active{width:72px;height:72px}
 }
 
+/* Reviews, light: same wet-teal ground as the portable section, abyss quote, teal-deep details. */
+.voice-section{--vc-bg:#DDF1EB;--vc-teal:#0B7468;--vc-accent:#05221E;background:radial-gradient(55% 60% at 50% 45%,#EAF7F3 0%,rgba(234,247,243,0) 70%),linear-gradient(180deg,#D4EEE6 0%,#E1F3EE 100%);color:#05221E}
+.voice-head p{color:rgba(5,34,30,.68)}
+.voice-arrow{border-color:rgba(5,34,30,.2);color:#05221E}
+.voice-arrow.is-next{color:#FAF5EF}
+.voice-arrow.is-next:hover{filter:none;background:#0B3A33;border-color:#0B3A33;color:#FAF5EF}
+.voice-product{background:rgba(255,255,255,.7);border:1px solid rgba(11,116,104,.2);color:#0B7468}
+.voice-quotes blockquote{color:#05221E}
+.voice-dots button img{background:#C2E7DD}
+.voice-dots button.is-active{box-shadow:0 0 0 3px var(--vc-bg),0 0 0 5px rgba(11,116,104,.28)}
+.voice-tick{color:#fff}
+.voice-who>span{color:rgba(5,34,30,.55)}
+.voice-note{color:rgba(5,34,30,.55)}
+
 /* Additional homepage sections for Wipelo's three care specialties */
 .wellness-section{border-top:1px solid var(--hairline)}
 .wellness-section.dark{border-top-color:var(--hairline-dark)}
@@ -2572,6 +2586,35 @@ main{overflow-x:clip}
 
 .portable-section .portable-facts{background:transparent;border-color:rgba(255,255,255,.38);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;color:#05221E}
 
+/* Portable section, light: a pale wet-teal ground (the colour of a damp cloth) with off-white cards in abyss ink.
+   The CTA stays abyss, the darkest thing in the section, so it reads first. */
+.portable-section{--pt-ink:#05221E;--pt-teal:#0B7468;background:radial-gradient(60% 70% at 50% 58%,#C2E7DD 0%,rgba(194,231,221,0) 70%),linear-gradient(180deg,#E4F4EF 0%,#D4EEE6 100%);color:#05221E}
+.portable-section .portable-tag{color:#0B7468;opacity:1}
+.portable-section .portable-head h2{color:#05221E}
+.portable-section .portable-head h2 em{color:#0B7468}
+.portable-section .portable-use,.portable-section .portable-sheet{background:rgba(255,255,255,.74);border:1px solid rgba(11,116,104,.14);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 22px 40px -30px rgba(5,34,30,.35)}
+.portable-section .portable-use span{color:#0B7468;opacity:1}
+.portable-section .portable-use h3{color:#05221E}
+.portable-section .portable-use p{color:rgba(5,34,30,.72)}
+.portable-section .portable-sheet{background:rgba(244,251,248,.62);color:#05221E}
+.portable-section .portable-sheet-title{color:#0B7468}
+.portable-section .portable-sheet .marker,.portable-section .portable-sheet-row .v .marker{color:rgba(5,34,30,.5)}
+.portable-section .portable-sheet-row{color:rgba(5,34,30,.66)}
+.portable-section .portable-sheet-row .k{color:rgba(5,34,30,.66)}
+.portable-section .portable-sheet-row .v{color:#05221E}
+.portable-section .portable-sheet-row::before{background:#0B7468}
+.portable-section .portable-sheet-row.is-front{background:#D3EEE6;color:#05221E}
+.portable-section .portable-sheet-row.is-front .k{color:#05221E}
+.portable-section .portable-sheet-row:hover{background:rgba(11,116,104,.08)}
+.portable-section .portable-sheet-row:focus-visible{outline-color:#0B7468}
+.portable-section .portable-stack::before{background:radial-gradient(closest-side,rgba(255,255,255,.7),rgba(255,255,255,.25) 70%,transparent);border-color:rgba(11,116,104,.16)}
+.portable-section .portable-btn{background:#05221E;color:#FAF5EF;border-color:#05221E;box-shadow:0 14px 30px -16px rgba(5,34,30,.6)}
+.portable-section .portable-btn span{color:#8FE3CC}
+.portable-section .portable-btn:hover{background:#0B3A33;border-color:#0B3A33}
+.portable-section .portable-btn:focus-visible{outline-color:#0B7468}
+.portable-section .portable-facts{background:rgba(255,255,255,.45);border-color:rgba(11,116,104,.18);color:rgba(5,34,30,.72)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.portable-section .portable-use,.portable-section .portable-sheet{background:#F7FCFA}}
+
 /* "Each with its own science" on the quiz palette: mist ground, abyss text,
    teal-deep accents, flat cream cards. */
 .needs-section{--nd-bg:var(--mist);background:var(--mist);color:var(--ink)}
@@ -3056,6 +3099,28 @@ html.lightbox-lock{overflow:hidden}
 .pdp6-add:focus-visible{outline:2px solid var(--abyss);outline-offset:3px}
 .pdp6-add:disabled{opacity:.55;cursor:not-allowed}
 .pdp6-add.is-small{flex:none;width:auto;padding:13px 22px;border-radius:999px;font-size:14.5px}
+
+/* Buy box, light: selections read as a pale wash of each product's own tone with a crisp accent border
+   (teal for ON THE GO, slate for SPOTLESS, clay for HER) instead of solid dark or bright-teal blocks. */
+.pdp6-page{--pdp6-select:var(--pdp6-soft)}
+.pdp6-short-pitch{background:var(--pdp6-soft);color:var(--abyss);border:1px solid color-mix(in srgb,var(--pdp6-accent) 18%,transparent);box-shadow:none}
+.pdp6-short-pitch>span,.pdp6-short-pitch a b{color:var(--pdp6-accent)}
+.pdp6-short-pitch a{color:var(--abyss)}
+.pdp6-short-pitch a:focus-visible{outline-color:var(--pdp6-accent)}
+.pdp6-variants label.active .pdp6-variant-box{border-color:color-mix(in srgb,var(--pdp6-accent) 28%,transparent);box-shadow:none}
+.pdp6-purchase-options label.active{border-color:color-mix(in srgb,var(--pdp6-accent) 28%,transparent);box-shadow:none}
+.pdp6-purchase-options input{accent-color:var(--pdp6-accent)}
+.pdp6-variant-badge{background:#fff;border:1px solid color-mix(in srgb,var(--pdp6-accent) 25%,transparent);box-shadow:none}
+.pdp6-variant-save{background:var(--pdp6-soft);color:var(--pdp6-accent);border:1px solid color-mix(in srgb,var(--pdp6-accent) 30%,transparent)}
+.pdp6-variants label.active .pdp6-variant-save{background:#fff}
+.pdp6-frequency-picker button{background:rgba(255,255,255,.6);border-color:color-mix(in srgb,var(--pdp6-accent) 22%,transparent)}
+.pdp6-frequency-picker button.active{background:#fff;border-color:color-mix(in srgb,var(--pdp6-accent) 40%,transparent);box-shadow:none;color:var(--abyss)}
+.pdp6-frequency-picker button.active i{color:var(--pdp6-accent)}
+.pdp6-subscribe-benefits svg{color:var(--pdp6-accent)}
+.pdp6-add{background:var(--pdp6-accent);color:#fff;box-shadow:0 14px 28px -18px color-mix(in srgb,var(--pdp6-accent) 80%,transparent)}
+.pdp6-add span{color:rgba(255,255,255,.75)}
+.pdp6-add:hover:not(:disabled){background:var(--abyss)}
+.pdp6-add:focus-visible{outline-color:var(--pdp6-accent)}
 .pdp6-renewal{margin-top:10px;color:var(--pdp6-muted);font-size:12px;line-height:1.45}
 .pdp6-renewal a{color:inherit;text-decoration:underline}
 .pdp6-micro-trust{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;color:var(--pdp6-muted);font-size:12px}
