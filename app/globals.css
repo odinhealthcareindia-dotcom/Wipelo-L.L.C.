@@ -2762,6 +2762,14 @@ main{overflow-x:clip}
   .pdp6-why-media img{aspect-ratio:4/3}
   .pdp6-why-list{max-width:none}
 }
+/* "Why it works", light: each product's pale tint as the ground, abyss type, accent icons. */
+.pdp6-why{background:var(--pdp6-soft);color:var(--abyss)}
+.pdp6-why-copy h2,.pdp6-why-list h3{color:var(--abyss)}
+.pdp6-why-intro,.pdp6-why-list p{color:rgba(5,34,30,.68)}
+.pdp6-why-list li+li{border-top-color:color-mix(in srgb,var(--pdp6-accent) 16%,transparent)}
+.pdp6-why-badge{box-shadow:0 0 0 1px color-mix(in srgb,var(--pdp6-accent) 18%,transparent)}
+.pdp6-why-list small{color:var(--pdp6-accent)}
+.pdp6-why-media img{box-shadow:0 24px 48px -32px rgba(5,34,30,.45)}
 .pdp6-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;margin-top:clamp(48px,6vw,80px)}
 .pdp6-story-media img,.pdp6-quality-media img,.pdp6-usage-media img,.pdp6-texture img{width:100%;aspect-ratio:1/1;border-radius:24px;object-fit:cover}
 /* Square step-by-step GIFs (e.g. ON THE GO) show whole, not cropped to 4:3. */
